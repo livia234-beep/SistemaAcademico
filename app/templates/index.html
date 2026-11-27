@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block titulo %}Início | Sistema Acadêmico{% endblock %}
+{% block conteudo %}
+<section class="cabecalho"><span class="etiqueta">GESTÃO ACADÊMICA</span>
+<h1>Sistema Acadêmico</h1><p>Consulte os dados cadastrados nas funcionalidades do sistema.</p></section>
+<section class="grade">{% for nome, url in funcionalidades %}
+<a class="card" href="{% url url %}"><span>{{ nome }}</span><strong>Consultar dados →</strong></a>
+{% endfor %}</section>
+{% endblock %}

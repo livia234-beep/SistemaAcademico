@@ -1,0 +1,19 @@
+SISTEMA ACADEMICO - ARQUIVOS PRONTOS
+
+1. Faça uma cópia de segurança da pasta do projeto.
+2. Extraia o ZIP na pasta principal SistemaAcademico, mantendo as pastas.
+3. Os arquivos app/views.py e sistema_academico/urls.py serão substituídos.
+4. Não substitua models.py, admin.py, migrations ou o banco de dados.
+5. No terminal, na pasta que contém manage.py, com .venv ativa e PostgreSQL iniciado:
+
+   python manage.py check
+
+6. Se não houver erros:
+
+   python manage.py runserver
+
+7. Abra http://127.0.0.1:8000/
+
+O menu inicial abre as listagens. O botão Administração abre o Django Admin.
+Os cadastros, edições e exclusões continuam disponíveis pelo Django Admin nesta etapa.
+Os diagramas em PlantUML estão no arquivo DIAGRAMAS.md.
